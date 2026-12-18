@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+.env
+.env.*
+*.pem
+*.key
+*.pub
+*.tfstate
+*.log
+.DS_Store
+secret.txt
+kubeconfig
+.kube/
+*.docx
+*.pdf
